@@ -1,0 +1,40 @@
+{
+  "apps": [
+    {
+      "name": "kickback-farm-1",
+      "script": "npx",
+      "args": "tsx src/index.ts",
+      "cwd": "/workspace/kickback-toola",
+      "interpreter": "none",
+      "autorestart": true,
+      "max_restarts": 10,
+      "restart_delay": 5000,
+      "env": {
+        "NODE_ENV": "production",
+        "AUTH_PROFILE": "default"
+      },
+      "log_date_format": "YYYY-MM-DD HH:mm:ss",
+      "error_file": "/root/.kickback-farm/error-1.log",
+      "out_file": "/root/.kickback-farm/output-1.log",
+      "merge_logs": true
+    },
+    {
+      "name": "kickback-farm-2",
+      "script": "npx",
+      "args": "tsx src/index.ts",
+      "cwd": "/workspace/kickback-toola",
+      "interpreter": "none",
+      "autorestart": true,
+      "max_restarts": 10,
+      "restart_delay": 5000,
+      "env": {
+        "NODE_ENV": "production",
+        "AUTH_PROFILE": "alt"
+      },
+      "log_date_format": "YYYY-MM-DD HH:mm:ss",
+      "error_file": "/root/.kickback-farm/error-2.log",
+      "out_file": "/root/.kickback-farm/output-2.log",
+      "merge_logs": true
+    }
+  ]
+}
